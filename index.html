@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — STM Hospital Visitations</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --parchment: #F6F1E7;
+      --ink: #2B211B;
+      --ink-muted: #6E5F53;
+      --red: #8A3033;
+      --radius: 10px;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
+      background: var(--parchment);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 2rem 1rem 4rem;
+    }
+
+    .container { max-width: 680px; margin: 0 auto; }
+
+    header { margin-bottom: 2.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid rgba(43,33,27,.12); }
+    header h1 { font-size: 1.6rem; font-weight: 700; color: var(--red); }
+    header p  { font-size: .875rem; color: var(--ink-muted); margin-top: .35rem; }
+
+    h2 { font-size: 1.05rem; font-weight: 700; margin: 2rem 0 .5rem; color: var(--ink); }
+    p, li { font-size: .9375rem; color: var(--ink); margin-bottom: .6rem; }
+    ul { padding-left: 1.4rem; margin-bottom: .6rem; }
+    li { margin-bottom: .25rem; }
+
+    .divider {
+      border: none;
+      border-top: 2px solid var(--red);
+      opacity: .25;
+      margin: 3.5rem 0 2.5rem;
+    }
+
+    section[lang="ar"] {
+      direction: rtl;
+      font-family: -apple-system, "Helvetica Neue", Arial, "Noto Sans Arabic", sans-serif;
+    }
+    section[lang="ar"] ul { padding-right: 1.4rem; padding-left: 0; }
+
+    @media (prefers-color-scheme: dark) {
+      :root { --parchment: #1C1512; --ink: #F2E9DC; --ink-muted: #B3A492; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- ── English ── -->
+  <section lang="en">
+    <header>
+      <h1>Privacy Policy</h1>
+      <p>STM Hospital Visitations &middot; Last updated: July 2026</p>
+    </header>
+
+    <h2>Who we are</h2>
+    <p>This app ("STM Hospital Visitations") is operated by
+       <strong>St Mary & St Athanasius Coptic Orthodox Church</strong>
+       ("we", "the parish"). It is not publicly available; access requires a
+       personal code issued by the parish administrator.</p>
+
+    <h2>What data we collect</h2>
+    <p>When a clergy member uses the app, the following data is stored on our
+       Supabase-hosted server:</p>
+    <ul>
+      <li><strong>Clergy profile</strong> — the name (English and Arabic) and
+          role assigned by the administrator. Clergy do not create their own
+          accounts; the administrator creates them.</li>
+      <li><strong>Patient pastoral records</strong> — the name, hospital,
+          ward/room, and phone number of parishioners in hospital,
+          as entered by clergy for the purpose of coordinating visits.</li>
+      <li><strong>Visit logs</strong> — the date, officiating clergy member,
+          whether communion was given, and an optional note for each recorded
+          pastoral visit.</li>
+      <li><strong>Private favorites</strong> — which patients a specific
+          clergy member has marked for personal follow-up. Visible only to
+          that clergy member.</li>
+    </ul>
+
+    <h2>How we use the data</h2>
+    <p>All data is used solely to coordinate pastoral hospital visits within
+       the parish. We do not use any data for advertising, analytics, or any
+       purpose other than operating the app for authorized clergy.</p>
+
+    <h2>Who can access the data</h2>
+    <ul>
+      <li>All active clergy can see the patient list, visit history, and
+          which clergy member made each visit.</li>
+      <li>Private favorites are visible only to the clergy member who set
+          them — not even administrators can see them.</li>
+      <li>Archived patients (removed from the active list) are visible only
+          to administrators.</li>
+      <li>No data is shared with third parties, advertisers, or data brokers.</li>
+    </ul>
+
+    <h2>Third-party services</h2>
+    <p>The app uses <strong>Supabase</strong> (supabase.com) as its backend
+       database and authentication service. Supabase stores data in
+       AWS-hosted infrastructure. No other third-party SDKs with data-sharing
+       or tracking capabilities are included in the app.</p>
+
+    <h2>Data retention</h2>
+    <p>Pastoral records are retained for as long as the parish operates the
+       app. Individual clergy access codes can be revoked by the administrator
+       at any time. Clergy members can request removal of their own access
+       from within the app (Settings → Remove my access), which flags their
+       account for the administrator.</p>
+
+    <h2>Security</h2>
+    <p>Access codes are stored as salted, peppered SHA-256 hashes — the
+       plaintext code is never saved on the server. All data is transmitted
+       over HTTPS. Sessions are stored in the device's secure Keychain.</p>
+
+    <h2>Children</h2>
+    <p>This app is for adult clergy members only and is not directed at
+       children under 13.</p>
+
+    <h2>Contact</h2>
+    <p>For questions about this privacy policy or to request deletion of
+       your data, contact:
+       <strong>[andrew@azdevs.ca]</strong></p>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ── Arabic ── -->
+  <section lang="ar">
+    <header>
+      <h1>سياسة الخصوصية</h1>
+      <p>زيارات مستشفى STM &middot; آخر تحديث: يوليو 2026</p>
+    </header>
+
+    <h2>من نحن</h2>
+    <p>هذا التطبيق ("زيارات مستشفى STM") تشغّله
+       <strong>[اسم الكنيسة] الكنيسة القبطية الأرثوذكسية</strong>
+       ("نحن"، "الرعية"). التطبيق غير متاح للعموم؛ الدخول يتطلب رمزًا
+       شخصيًا يُصدره المسؤول في الرعية.</p>
+
+    <h2>البيانات التي نجمعها</h2>
+    <p>عند استخدام الكاهن للتطبيق، تُحفظ البيانات التالية على خادمنا:</p>
+    <ul>
+      <li><strong>بيانات الكاهن</strong> — الاسم بالإنجليزية والعربية والرتبة،
+          يُنشئها المسؤول ولا يُنشئها الكاهن بنفسه.</li>
+      <li><strong>سجلات المرضى الرعوية</strong> — اسم المريض والمستشفى
+          والدور والغرفة والتليفون، يُدخلها الكهنة لتنسيق الزيارات.</li>
+      <li><strong>سجلات الافتقاد</strong> — التاريخ واسم الكاهن وما إذا
+          تم التناول وملاحظة اختيارية لكل زيارة مسجّلة.</li>
+      <li><strong>القائمة الخاصة</strong> — المرضى الذين أضافهم الكاهن
+          لمتابعته الشخصية، ولا يراها أحد غيره.</li>
+    </ul>
+
+    <h2>كيف نستخدم البيانات</h2>
+    <p>تُستخدم جميع البيانات حصريًا لتنسيق الزيارات الرعوية داخل الرعية.
+       لا نستخدم أي بيانات للإعلانات أو التحليلات أو أي غرض آخر.</p>
+
+    <h2>من يستطيع الوصول إلى البيانات</h2>
+    <ul>
+      <li>جميع الكهنة النشطين يستطيعون رؤية قائمة المرضى وسجل الافتقاد.</li>
+      <li>القوائم الخاصة لا يراها إلا الكاهن الذي أنشأها، ولا حتى المسؤول.</li>
+      <li>المرضى المؤرشفون لا يراهم إلا المسؤول.</li>
+      <li>لا تُشارَك أي بيانات مع جهات خارجية أو معلنين أو وسطاء بيانات.</li>
+    </ul>
+
+    <h2>خدمات الطرف الثالث</h2>
+    <p>يستخدم التطبيق <strong>Supabase</strong> (supabase.com) كخادم قاعدة
+       بيانات وخدمة مصادقة. تُخزَّن البيانات على بنية تحتية مستضافة على AWS.
+       لا يتضمن التطبيق أي حزم تطوير خارجية بإمكانيات تتبع أو مشاركة بيانات.</p>
+
+    <h2>مدة الاحتفاظ بالبيانات</h2>
+    <p>تُحتفظ بالسجلات الرعوية طالما تشغّل الرعية التطبيق. يمكن للمسؤول
+       إلغاء رمز الدخول لأي كاهن في أي وقت. يمكن للكاهن طلب إلغاء وصوله
+       من داخل التطبيق (الإعدادات ← إلغاء وصولي).</p>
+
+    <h2>الأمان</h2>
+    <p>تُحفظ رموز الدخول كـ SHA-256 مُجزّأ ومُضلَّل، ولا يُحفظ الرمز
+       النصي على الخادم أبدًا. جميع البيانات تُرسَل عبر HTTPS. الجلسات
+       تُحفظ في Keychain الآمن على الجهاز.</p>
+
+    <h2>الأطفال</h2>
+    <p>هذا التطبيق مخصص للكهنة البالغين فقط وغير موجّه للأطفال دون 13 عامًا.</p>
+
+    <h2>التواصل</h2>
+    <p>للاستفسار عن هذه السياسة أو طلب حذف بياناتك، تواصل على:
+       <strong>[admin-email@example.com]</strong></p>
+  </section>
+
+</div>
+</body>
+</html>
