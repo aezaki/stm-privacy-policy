@@ -39,6 +39,9 @@
     <li><strong>Visit logs:</strong> the date of each visit, which clergy member made it, whether communion was given, and an optional note.</li>
     <li><strong>Private favorites:</strong> which patients a clergy member has added to their own "My list".</li>
   </ul>
+  <ul>
+    <li><strong>Crash reports:</strong> if the app crashes or freezes, iOS gives it a technical report (which part of the app failed, the app and iOS version). The app sends this to our database, linked to your account, so we can fix the problem. It contains no patient details.</li>
+  </ul>
   <p>The app has no advertising, analytics or tracking tools, and it does not collect your location, contacts or photos.</p>
 
   <h2>How we use the data</h2>
@@ -49,12 +52,14 @@
     <li>Active priests and admins can see the patient list, visit history, and which clergy member made each visit.</li>
     <li>Reception accounts can only add new patients and cannot view the patient list.</li>
     <li>Your "My list" favorites are visible only to you, and administrators cannot see them.</li>
-    <li>Archived patients and access requests are visible only to administrators.</li>
+    <li>Archived patients, access requests, crash reports and clergy email addresses are visible only to administrators.</li>
   </ul>
   <p>These rules are enforced on the server, not only in the app.</p>
 
   <h2>On your device</h2>
-  <p>If you turn on Face ID, your sign-in session is stored in your device's secure Keychain. Face ID itself is handled by iOS, and the app never receives your biometric data. If you use "Plan a visit", the app asks for write-only calendar access so it can add one event. It never reads your calendar.</p>
+  <p>Your sign-in session is stored in your device's secure Keychain. If you turn on Face ID, your email and password are also stored there, locked so that iOS releases them only after a Face ID match on that device. They never leave the phone, aren't included in backups, and are deleted if you delete your account. Face ID itself is handled by iOS, and the app never receives your biometric data.</p>
+  <p>To open quickly and work with a weak signal, the app keeps an encrypted copy of the last patient list on your device. iOS keeps it unreadable while the phone is locked, and the app deletes it when you sign out.</p>
+  <p>If you use "Plan a visit", the app asks for write-only calendar access so it can add one event. It never reads your calendar.</p>
 
   <h2>Service providers</h2>
   <ul>
@@ -67,7 +72,8 @@
   <p>All data is sent over HTTPS. Access to every record is checked on the server against your role.</p>
 
   <h2>Keeping and deleting data</h2>
-  <p>Pastoral records are kept for as long as the parish uses the app. Administrators can archive or permanently delete patient records, and can deactivate or delete clergy accounts. To remove your own account, open Profile and tap "Remove my access". The administrator will then remove your account and its personal data. You can also email us to ask for your data to be deleted.</p>
+  <p>Pastoral records are kept for as long as the parish uses the app. Administrators can archive or permanently delete patient records, and can deactivate or delete clergy accounts.</p>
+  <p>To delete your own account, open Profile and tap "Delete my account". This happens straight away: your sign-in, name, email address, favorites and any access request are deleted, and you're signed out on every device. Visits you logged stay in the patients' history so the parish keeps an accurate pastoral record, but they show as "Former clergy member" and are no longer linked to you. An administrator deleting a clergy account does the same. You can also email us to ask for your data to be deleted.</p>
 
   <h2>Children</h2>
   <p>The app is for adult clergy only and is not directed at children.</p>
